@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:33:33Z",
-  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/46941585003",
+  "generatedAt": "2026-12-02T19:25:34Z",
+  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/46951596295",
   "scheduleMinutes": 60,
   "sources": {
     "acp-gatun": {
       "id": "acp-gatun",
       "name": "ACP · Indicadores de Gatún",
       "url": "https://evtms-rpts.pancanal.com/eng/h2o/GatunWaterIndicators.pdf",
-      "checkedAt": "2026-12-02T18:33:27Z",
-      "lastSuccessAt": "2026-12-02T18:33:27Z",
+      "checkedAt": "2026-12-02T19:25:29Z",
+      "lastSuccessAt": "2026-12-02T19:25:29Z",
       "status": "ok",
       "sourceDate": "2026-12-02",
       "error": null,
@@ -28,8 +28,8 @@
       "id": "acp-advisories",
       "name": "ACP · Avisos a las navieras",
       "url": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
-      "checkedAt": "2026-12-02T18:33:27Z",
-      "lastSuccessAt": "2026-12-02T18:33:27Z",
+      "checkedAt": "2026-12-02T19:25:29Z",
+      "lastSuccessAt": "2026-12-02T19:25:29Z",
       "status": "ok",
       "sourceDate": "2026-11-26",
       "error": null,
@@ -100,8 +100,8 @@
       "id": "noaa",
       "name": "NOAA · ENSO",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "checkedAt": "2026-12-02T18:33:27Z",
-      "lastSuccessAt": "2026-12-02T18:33:27Z",
+      "checkedAt": "2026-12-02T19:25:29Z",
+      "lastSuccessAt": "2026-12-02T19:25:29Z",
       "status": "ok",
       "sourceDate": "2026-11-12",
       "error": null,
@@ -135,8 +135,8 @@
       "id": "enfen",
       "name": "ENFEN · Comunicados oficiales",
       "url": "https://enfen.imarpe.gob.pe/comunicados/",
-      "checkedAt": "2026-12-02T18:33:27Z",
-      "lastSuccessAt": "2026-12-02T18:33:27Z",
+      "checkedAt": "2026-12-02T19:25:29Z",
+      "lastSuccessAt": "2026-12-02T19:25:29Z",
       "status": "partial",
       "sourceDate": "2026-12-01",
       "error": "Comunicado identificado en el índice. PDF sin verificar: El PDF y el índice no coinciden en número y fecha",
@@ -144,7 +144,7 @@
         "latest": {
           "number": "21-2026",
           "title": "Comunicado Oficial ENFEN N.º 21-2026",
-          "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b104c2487d0b1796230180",
+          "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1067a9567631796237225",
           "publishedAt": "2026-12-01",
           "documentVerified": false
         },
@@ -152,7 +152,7 @@
           {
             "number": "21-2026",
             "title": "Comunicado Oficial ENFEN N.º 21-2026",
-            "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b104c2487d0b1796230180",
+            "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1067a9567631796237225",
             "publishedAt": "2026-12-01",
             "documentVerified": false
           }
@@ -166,8 +166,8 @@
       "id": "dhn",
       "name": "DHN · Avisos de oleaje",
       "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-      "checkedAt": "2026-12-02T18:33:27Z",
-      "lastSuccessAt": "2026-12-02T18:33:27Z",
+      "checkedAt": "2026-12-02T19:25:29Z",
+      "lastSuccessAt": "2026-12-02T19:25:29Z",
       "status": "ok",
       "sourceDate": "2026-11-24",
       "error": null,
@@ -231,11 +231,11 @@
       "id": "dicapi",
       "name": "DICAPI · Estado por instalación",
       "url": "https://www.dicapi.mil.pe/estado-de-puertos",
-      "checkedAt": "2026-12-02T18:33:27Z",
-      "lastSuccessAt": "2026-12-02T18:33:27Z",
+      "checkedAt": "2026-12-02T19:25:29Z",
+      "lastSuccessAt": "2026-12-02T19:25:29Z",
       "status": "partial",
       "sourceDate": null,
-      "error": "6 instalación(es) con diferencias entre resumen e historial.",
+      "error": "5 instalación(es) con diferencias entre resumen e historial.",
       "data": {
         "ports": [
           {
@@ -630,31 +630,29 @@
             "status": "Cierre Total del Puerto",
             "level": "Nivel V",
             "levelId": 5,
-            "publishedAt": "2026-11-28T15:00:00.000Z",
-            "updatedAt": "2026-11-29T03:13:49.000Z",
-            "resolutionNumber": "RC 096 2026 MGP DICAPI CY",
-            "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/45efa972-5db8-442f-848d-3467132db93d.pdf",
+            "publishedAt": "2026-12-02T19:00:00.000Z",
+            "updatedAt": "2026-12-02T18:31:22.000Z",
+            "resolutionNumber": "RC 099 2026 MGP DICAPI CY",
+            "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/929115e4-0ddb-4083-bf1f-6fafa73ea43f.pdf",
             "resolutionVerified": false,
             "latest": {
-              "id": 36413,
-              "status": "Puerto Abierto",
-              "level": "Nivel I",
-              "levelId": 1,
+              "id": 36482,
+              "status": "Cierre Total del Puerto",
+              "level": "Nivel V",
+              "levelId": 5,
               "reason": null,
-              "resolutionNumber": "RC 096 2026 MGP DICAPI CY",
-              "publishedAt": "2026-11-28T15:00:00.000Z",
-              "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/45efa972-5db8-442f-848d-3467132db93d.pdf",
+              "resolutionNumber": "RC 099 2026 MGP DICAPI CY",
+              "publishedAt": "2026-12-02T19:00:00.000Z",
+              "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/929115e4-0ddb-4083-bf1f-6fafa73ea43f.pdf",
               "resolutionVerified": false
             },
-            "discrepancy": true,
-            "needsValidation": true,
+            "discrepancy": false,
+            "needsValidation": false,
             "historyStatus": "ok",
             "historyScope": "Primera página del historial oficial, hasta 10 registros.",
             "historySampleSize": 10,
-            "historyTotalRecords": 40,
-            "issues": [
-              "El resumen y el historial difieren en el estado/nivel. Confirmar el alcance y la vigencia con capitanía/terminal."
-            ],
+            "historyTotalRecords": 41,
+            "issues": [],
             "sourceUrl": "https://www.dicapi.mil.pe/api/ports?captaincy=7",
             "historyUrl": "https://www.dicapi.mil.pe/api/ports?history=true&portId=162&page=1&pageSize=10"
           },
@@ -746,7 +744,7 @@
             "open": 1,
             "partiallyClosed": 2,
             "closed": 3,
-            "discrepancies": 1
+            "discrepancies": 0
           }
         ],
         "warnings": [
@@ -759,11 +757,11 @@
         "timezoneNote": "Las fechas JSON incluyen Z (UTC). La interfaz puede mostrarlas en hora de Perú.",
         "historyLabel": "Registro más reciente devuelto en la primera página del historial",
         "publicPageUrl": "https://www.dicapi.mil.pe/estado-de-puertos",
-        "discrepancyCount": 6,
+        "discrepancyCount": 5,
         "incompleteHistoryCount": 0
       },
-      "checksum": "155110cc1d4733dd0d083bcaec8ccd80f370f0519a7a2f76816db977fd868280",
-      "changedAt": "2026-12-02T18:33:27Z"
+      "checksum": "6ce71eb9dd5432151e15b24a203910598f8b484293aa1d84a473317551d712a9",
+      "changedAt": "2026-12-02T19:25:29Z"
     }
   }
 }
