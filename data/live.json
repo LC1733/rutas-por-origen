@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T19:25:34Z",
-  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/46951596295",
+  "generatedAt": "2026-12-02T20:27:40Z",
+  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/46963498489",
   "scheduleMinutes": 60,
   "sources": {
     "acp-gatun": {
       "id": "acp-gatun",
       "name": "ACP · Indicadores de Gatún",
       "url": "https://evtms-rpts.pancanal.com/eng/h2o/GatunWaterIndicators.pdf",
-      "checkedAt": "2026-12-02T19:25:29Z",
-      "lastSuccessAt": "2026-12-02T19:25:29Z",
+      "checkedAt": "2026-12-02T20:27:35Z",
+      "lastSuccessAt": "2026-12-02T20:27:35Z",
       "status": "ok",
       "sourceDate": "2026-12-02",
       "error": null,
@@ -28,24 +28,30 @@
       "id": "acp-advisories",
       "name": "ACP · Avisos a las navieras",
       "url": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
-      "checkedAt": "2026-12-02T19:25:29Z",
-      "lastSuccessAt": "2026-12-02T19:25:29Z",
-      "status": "ok",
-      "sourceDate": "2026-11-26",
-      "error": null,
+      "checkedAt": "2026-12-02T20:27:35Z",
+      "lastSuccessAt": "2026-12-02T20:27:35Z",
+      "status": "partial",
+      "sourceDate": null,
+      "error": "Índice actualizado. Fecha del último PDF sin verificar: El PDF está protegido o excede el límite de páginas",
       "data": {
         "latest": {
-          "number": "A-43-2026",
-          "title": "A-43-2026 Second Round – Long-Term Slot Allocation (LoTSA) Panamax Auction",
-          "url": "https://pancanal.com/wp-content/uploads/2026/11/Advisory-LoTSA-Panamax-Second-Round.pdf",
-          "publishedAt": "2026-11-26"
+          "number": "A-44-2026",
+          "title": "A-44-2026 Adjustment to the Maximum Allowable Draft in the Neopanamax Locks",
+          "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf",
+          "publishedAt": null
         },
         "items": [
+          {
+            "number": "A-44-2026",
+            "title": "A-44-2026 Adjustment to the Maximum Allowable Draft in the Neopanamax Locks",
+            "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf",
+            "publishedAt": null
+          },
           {
             "number": "A-43-2026",
             "title": "A-43-2026 Second Round – Long-Term Slot Allocation (LoTSA) Panamax Auction",
             "url": "https://pancanal.com/wp-content/uploads/2026/11/Advisory-LoTSA-Panamax-Second-Round.pdf",
-            "publishedAt": "2026-11-26"
+            "publishedAt": null
           },
           {
             "number": "A-42-2026",
@@ -82,26 +88,20 @@
             "title": "A-37-2026 Long-Term Slot Allocation Program 2027 and Modification to Transit Reservation System tariffs",
             "url": "https://pancanal.com/wp-content/uploads/2026/10/ADV-37-2026-Long-Term-Slot-Allocation-Program-2027-and-Modification-to-Transit-Reservation-System-tariffs.pdf",
             "publishedAt": null
-          },
-          {
-            "number": "A-36-2026",
-            "title": "A-36-2026 Increase in the Number of Neopanamax Booking Slots, Draft Adjustment and Transit Reservation System",
-            "url": "https://pancanal.com/wp-content/uploads/2026/04/ADV-36-2026-Increase-in-the-Number-of-Neopanamax-Booking-Slots-Draft-Adjustment-and-Transit-Reservation-System.pdf",
-            "publishedAt": null
           }
         ],
         "bookingSlotsRequireReview": true,
         "scope": "Detecta avisos nuevos. No cambia automáticamente cupos, tarifas ni límites normativos."
       },
-      "checksum": "54db6461dd6e65e371b51a485ce0c5efef5ad4d9c2a13df71339f9d3bd68f409",
-      "changedAt": "2026-11-26T21:21:24Z"
+      "checksum": "eceb90e68f517141930682377c97c3184ee3e359ba581e2e0170ec8897f68e35",
+      "changedAt": "2026-12-02T20:27:35Z"
     },
     "noaa": {
       "id": "noaa",
       "name": "NOAA · ENSO",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "checkedAt": "2026-12-02T19:25:29Z",
-      "lastSuccessAt": "2026-12-02T19:25:29Z",
+      "checkedAt": "2026-12-02T20:27:35Z",
+      "lastSuccessAt": "2026-12-02T20:27:35Z",
       "status": "ok",
       "sourceDate": "2026-11-12",
       "error": null,
@@ -135,8 +135,8 @@
       "id": "enfen",
       "name": "ENFEN · Comunicados oficiales",
       "url": "https://enfen.imarpe.gob.pe/comunicados/",
-      "checkedAt": "2026-12-02T19:25:29Z",
-      "lastSuccessAt": "2026-12-02T19:25:29Z",
+      "checkedAt": "2026-12-02T20:27:35Z",
+      "lastSuccessAt": "2026-12-02T20:27:35Z",
       "status": "partial",
       "sourceDate": "2026-12-01",
       "error": "Comunicado identificado en el índice. PDF sin verificar: El PDF y el índice no coinciden en número y fecha",
@@ -166,8 +166,8 @@
       "id": "dhn",
       "name": "DHN · Avisos de oleaje",
       "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-      "checkedAt": "2026-12-02T19:25:29Z",
-      "lastSuccessAt": "2026-12-02T19:25:29Z",
+      "checkedAt": "2026-12-02T20:27:35Z",
+      "lastSuccessAt": "2026-12-02T20:27:35Z",
       "status": "ok",
       "sourceDate": "2026-11-24",
       "error": null,
@@ -231,8 +231,8 @@
       "id": "dicapi",
       "name": "DICAPI · Estado por instalación",
       "url": "https://www.dicapi.mil.pe/estado-de-puertos",
-      "checkedAt": "2026-12-02T19:25:29Z",
-      "lastSuccessAt": "2026-12-02T19:25:29Z",
+      "checkedAt": "2026-12-02T20:27:35Z",
+      "lastSuccessAt": "2026-12-02T20:27:35Z",
       "status": "partial",
       "sourceDate": null,
       "error": "5 instalación(es) con diferencias entre resumen e historial.",
