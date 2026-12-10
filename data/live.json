@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T17:24:41Z",
-  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/48603715110",
+  "generatedAt": "2026-12-10T18:28:19Z",
+  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/48616516816",
   "scheduleMinutes": 60,
   "sources": {
     "acp-gatun": {
       "id": "acp-gatun",
       "name": "ACP · Indicadores de Gatún",
       "url": "https://evtms-rpts.pancanal.com/eng/h2o/GatunWaterIndicators.pdf",
-      "checkedAt": "2026-12-10T17:24:36Z",
-      "lastSuccessAt": "2026-12-10T17:24:36Z",
+      "checkedAt": "2026-12-10T18:28:16Z",
+      "lastSuccessAt": "2026-12-10T18:28:16Z",
       "status": "ok",
       "sourceDate": "2026-12-10",
       "error": null,
@@ -28,8 +28,8 @@
       "id": "acp-advisories",
       "name": "ACP · Avisos a las navieras",
       "url": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
-      "checkedAt": "2026-12-10T17:24:36Z",
-      "lastSuccessAt": "2026-12-10T17:24:36Z",
+      "checkedAt": "2026-12-10T18:28:16Z",
+      "lastSuccessAt": "2026-12-10T18:28:16Z",
       "status": "partial",
       "sourceDate": null,
       "error": "Índice actualizado. Fecha del último PDF sin verificar: El PDF está protegido o excede el límite de páginas",
@@ -100,8 +100,8 @@
       "id": "noaa",
       "name": "NOAA · ENSO",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "checkedAt": "2026-12-10T17:24:36Z",
-      "lastSuccessAt": "2026-12-10T17:24:36Z",
+      "checkedAt": "2026-12-10T18:28:16Z",
+      "lastSuccessAt": "2026-12-10T18:28:16Z",
       "status": "ok",
       "sourceDate": "2026-12-10",
       "error": null,
@@ -133,8 +133,8 @@
       "id": "enfen",
       "name": "ENFEN · Comunicados oficiales",
       "url": "https://enfen.imarpe.gob.pe/comunicados/",
-      "checkedAt": "2026-12-10T17:24:36Z",
-      "lastSuccessAt": "2026-12-10T17:24:36Z",
+      "checkedAt": "2026-12-10T18:28:16Z",
+      "lastSuccessAt": "2026-12-10T18:28:16Z",
       "status": "partial",
       "sourceDate": "2026-12-01",
       "error": "Comunicado identificado en el índice. PDF sin verificar: El PDF y el índice no coinciden en número y fecha",
@@ -142,7 +142,7 @@
         "latest": {
           "number": "21-2026",
           "title": "Comunicado Oficial ENFEN N.º 21-2026",
-          "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1ac9792a2421796917625",
+          "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1ae64bea03e1796925003",
           "publishedAt": "2026-12-01",
           "documentVerified": false
         },
@@ -150,7 +150,7 @@
           {
             "number": "21-2026",
             "title": "Comunicado Oficial ENFEN N.º 21-2026",
-            "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1ac9792a2421796917625",
+            "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1ae64bea03e1796925003",
             "publishedAt": "2026-12-01",
             "documentVerified": false
           }
@@ -164,25 +164,37 @@
       "id": "dhn",
       "name": "DHN · Avisos de oleaje",
       "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-      "checkedAt": "2026-12-10T17:24:36Z",
-      "lastSuccessAt": "2026-12-10T17:24:36Z",
+      "checkedAt": "2026-12-10T18:28:16Z",
+      "lastSuccessAt": "2026-12-10T18:28:16Z",
       "status": "ok",
-      "sourceDate": "2026-12-05",
+      "sourceDate": "2026-12-10",
       "error": null,
       "data": {
         "latest": {
-          "number": "53-26",
-          "title": "AVISO ESPECIAL DE OLEAJE NRO. 53-26 (Válido del 07 al 10 de diciembre del 2026)",
+          "number": "54-26",
+          "title": "AVISO ESPECIAL DE OLEAJE NRO. 54-26 (Válido del 11 al 16 de diciembre del 2026)",
           "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-          "pdfUrl": "https://www.dhn.mil.pe/Archivos/Oceanografia/Avisoespecial/Oleajes/5378.pdf",
-          "publishedAt": "2026-12-05",
-          "validFrom": "2026-12-07",
-          "validUntil": "2026-12-10",
+          "pdfUrl": "https://www.dhn.mil.pe/Archivos/Oceanografia/Avisoespecial/Oleajes/5379.pdf",
+          "publishedAt": "2026-12-10",
+          "validFrom": "2026-12-11",
+          "validUntil": "2026-12-16",
           "summary": "Aviso de oleaje. Revisar las condiciones específicas de cada zona en la publicación oficial.",
           "documentVerified": false,
           "evidenceFormat": "HTML oficial"
         },
         "items": [
+          {
+            "number": "54-26",
+            "title": "AVISO ESPECIAL DE OLEAJE NRO. 54-26 (Válido del 11 al 16 de diciembre del 2026)",
+            "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
+            "pdfUrl": "https://www.dhn.mil.pe/Archivos/Oceanografia/Avisoespecial/Oleajes/5379.pdf",
+            "publishedAt": "2026-12-10",
+            "validFrom": "2026-12-11",
+            "validUntil": "2026-12-16",
+            "summary": "Aviso de oleaje. Revisar las condiciones específicas de cada zona en la publicación oficial.",
+            "documentVerified": false,
+            "evidenceFormat": "HTML oficial"
+          },
           {
             "number": "53-26",
             "title": "AVISO ESPECIAL DE OLEAJE NRO. 53-26 (Válido del 07 al 10 de diciembre del 2026)",
@@ -206,31 +218,19 @@
             "summary": "Aviso de oleaje. Revisar las condiciones específicas de cada zona en la publicación oficial.",
             "documentVerified": false,
             "evidenceFormat": "HTML oficial"
-          },
-          {
-            "number": "50-26",
-            "title": "AVISO ESPECIAL DE OLEAJE NRO. 50-26 (Válido del 22 al 27 de noviembre del 2026)",
-            "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-            "pdfUrl": "https://www.dhn.mil.pe/Archivos/Oceanografia/Avisoespecial/Oleajes/5370.pdf",
-            "publishedAt": "2026-11-21",
-            "validFrom": "2026-11-22",
-            "validUntil": "2026-11-27",
-            "summary": "Aviso de oleaje. Revisar las condiciones específicas de cada zona en la publicación oficial.",
-            "documentVerified": false,
-            "evidenceFormat": "HTML oficial"
           }
         ],
         "scope": "Pronóstico de oleaje. No constituye el estado oficial de apertura o cierre de un puerto."
       },
-      "checksum": "4c6333a9c07631df80330afa4efa3b04b1ebfbfdea99117fe5a9508947a55f33",
-      "changedAt": "2026-12-06T16:20:44Z"
+      "checksum": "35c3c88f0a5a8fa08a914cabc59bd5be866573a6fc38d8df7ca73df158f849f0",
+      "changedAt": "2026-12-10T18:28:16Z"
     },
     "dicapi": {
       "id": "dicapi",
       "name": "DICAPI · Estado por instalación",
       "url": "https://www.dicapi.mil.pe/estado-de-puertos",
-      "checkedAt": "2026-12-10T17:24:36Z",
-      "lastSuccessAt": "2026-12-10T17:24:36Z",
+      "checkedAt": "2026-12-10T18:28:16Z",
+      "lastSuccessAt": "2026-12-10T18:28:16Z",
       "status": "partial",
       "sourceDate": null,
       "error": "3 instalación(es) con diferencias entre resumen e historial.",
