@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T13:26:02Z",
-  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/48556142027",
+  "generatedAt": "2026-12-10T14:26:06Z",
+  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/48567653892",
   "scheduleMinutes": 60,
   "sources": {
     "acp-gatun": {
       "id": "acp-gatun",
       "name": "ACP · Indicadores de Gatún",
       "url": "https://evtms-rpts.pancanal.com/eng/h2o/GatunWaterIndicators.pdf",
-      "checkedAt": "2026-12-10T13:25:58Z",
-      "lastSuccessAt": "2026-12-10T13:25:58Z",
+      "checkedAt": "2026-12-10T14:26:03Z",
+      "lastSuccessAt": "2026-12-10T14:26:03Z",
       "status": "ok",
       "sourceDate": "2026-12-10",
       "error": null,
@@ -28,8 +28,8 @@
       "id": "acp-advisories",
       "name": "ACP · Avisos a las navieras",
       "url": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
-      "checkedAt": "2026-12-10T13:25:58Z",
-      "lastSuccessAt": "2026-12-10T13:25:58Z",
+      "checkedAt": "2026-12-10T14:26:03Z",
+      "lastSuccessAt": "2026-12-10T14:26:03Z",
       "status": "partial",
       "sourceDate": null,
       "error": "Índice actualizado. Fecha del último PDF sin verificar: El PDF está protegido o excede el límite de páginas",
@@ -100,43 +100,41 @@
       "id": "noaa",
       "name": "NOAA · ENSO",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "checkedAt": "2026-12-10T13:25:58Z",
-      "lastSuccessAt": "2026-12-10T13:25:58Z",
+      "checkedAt": "2026-12-10T14:26:03Z",
+      "lastSuccessAt": "2026-12-10T14:26:03Z",
       "status": "ok",
-      "sourceDate": "2026-11-12",
+      "sourceDate": "2026-12-10",
       "error": null,
       "data": {
         "latest": {
           "title": "ENSO Diagnostic Discussion",
           "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-          "publishedAt": "2026-11-12",
+          "publishedAt": "2026-12-10",
           "alertStatus": "El Niño Advisory",
-          "summary": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
-          "nextReleaseDate": "2026-12-10",
-          "nino12AnomalyC": 4.4
+          "summary": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+          "nextReleaseDate": "2027-01-14"
         },
         "items": [
           {
             "title": "ENSO Diagnostic Discussion",
             "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-            "publishedAt": "2026-11-12",
+            "publishedAt": "2026-12-10",
             "alertStatus": "El Niño Advisory",
-            "summary": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
-            "nextReleaseDate": "2026-12-10",
-            "nino12AnomalyC": 4.4
+            "summary": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+            "nextReleaseDate": "2027-01-14"
           }
         ],
         "scope": "Boletín mensual. La fecha de consulta no es la fecha de la observación climática."
       },
-      "checksum": "5548aa8baca9fd616911f288cc6a02e84e500a46b4a1689dfde451943aab27a4",
-      "changedAt": "2026-11-12T14:22:10Z"
+      "checksum": "b35968f7d5f6a1966c11b5e4e33299fdecc92b4ea05052febca82809de88338b",
+      "changedAt": "2026-12-10T14:26:03Z"
     },
     "enfen": {
       "id": "enfen",
       "name": "ENFEN · Comunicados oficiales",
       "url": "https://enfen.imarpe.gob.pe/comunicados/",
-      "checkedAt": "2026-12-10T13:25:58Z",
-      "lastSuccessAt": "2026-12-10T13:25:58Z",
+      "checkedAt": "2026-12-10T14:26:03Z",
+      "lastSuccessAt": "2026-12-10T14:26:03Z",
       "status": "partial",
       "sourceDate": "2026-12-01",
       "error": "Comunicado identificado en el índice. PDF sin verificar: El PDF y el índice no coinciden en número y fecha",
@@ -144,7 +142,7 @@
         "latest": {
           "number": "21-2026",
           "title": "Comunicado Oficial ENFEN N.º 21-2026",
-          "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1a9172efc481796903282",
+          "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1aad7d73e1c1796910461",
           "publishedAt": "2026-12-01",
           "documentVerified": false
         },
@@ -152,7 +150,7 @@
           {
             "number": "21-2026",
             "title": "Comunicado Oficial ENFEN N.º 21-2026",
-            "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1a9172efc481796903282",
+            "url": "https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-21-2026-2/?wpdmdl=2227&refresh=6b1aad7d73e1c1796910461",
             "publishedAt": "2026-12-01",
             "documentVerified": false
           }
@@ -166,8 +164,8 @@
       "id": "dhn",
       "name": "DHN · Avisos de oleaje",
       "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-      "checkedAt": "2026-12-10T13:25:58Z",
-      "lastSuccessAt": "2026-12-10T13:25:58Z",
+      "checkedAt": "2026-12-10T14:26:03Z",
+      "lastSuccessAt": "2026-12-10T14:26:03Z",
       "status": "ok",
       "sourceDate": "2026-12-05",
       "error": null,
@@ -231,8 +229,8 @@
       "id": "dicapi",
       "name": "DICAPI · Estado por instalación",
       "url": "https://www.dicapi.mil.pe/estado-de-puertos",
-      "checkedAt": "2026-12-10T13:25:58Z",
-      "lastSuccessAt": "2026-12-10T13:25:58Z",
+      "checkedAt": "2026-12-10T14:26:03Z",
+      "lastSuccessAt": "2026-12-10T14:26:03Z",
       "status": "partial",
       "sourceDate": null,
       "error": "3 instalación(es) con diferencias entre resumen e historial.",
