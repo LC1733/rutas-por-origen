@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T15:20:19Z",
-  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/51967248556",
+  "generatedAt": "2026-12-26T16:20:26Z",
+  "runUrl": "https://github.com/LC1733/rutas-por-origen/actions/runs/51974388212",
   "scheduleMinutes": 60,
   "sources": {
     "acp-gatun": {
       "id": "acp-gatun",
       "name": "ACP · Indicadores de Gatún",
       "url": "https://evtms-rpts.pancanal.com/eng/h2o/GatunWaterIndicators.pdf",
-      "checkedAt": "2026-12-26T15:20:14Z",
-      "lastSuccessAt": "2026-12-26T15:20:14Z",
+      "checkedAt": "2026-12-26T16:20:22Z",
+      "lastSuccessAt": "2026-12-26T16:20:22Z",
       "status": "ok",
       "sourceDate": "2026-12-26",
       "error": null,
@@ -28,8 +28,8 @@
       "id": "acp-advisories",
       "name": "ACP · Avisos a las navieras",
       "url": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
-      "checkedAt": "2026-12-26T15:20:14Z",
-      "lastSuccessAt": "2026-12-26T15:20:14Z",
+      "checkedAt": "2026-12-26T16:20:22Z",
+      "lastSuccessAt": "2026-12-26T16:20:22Z",
       "status": "partial",
       "sourceDate": null,
       "error": "Índice actualizado. Fecha del último PDF sin verificar: El PDF está protegido o excede el límite de páginas",
@@ -100,8 +100,8 @@
       "id": "noaa",
       "name": "NOAA · ENSO",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "checkedAt": "2026-12-26T15:20:14Z",
-      "lastSuccessAt": "2026-12-26T15:20:14Z",
+      "checkedAt": "2026-12-26T16:20:22Z",
+      "lastSuccessAt": "2026-12-26T16:20:22Z",
       "status": "ok",
       "sourceDate": "2026-12-10",
       "error": null,
@@ -133,7 +133,7 @@
       "id": "enfen",
       "name": "ENFEN · Comunicados oficiales",
       "url": "https://enfen.imarpe.gob.pe/comunicados/",
-      "checkedAt": "2026-12-26T15:20:14Z",
+      "checkedAt": "2026-12-26T16:20:22Z",
       "lastSuccessAt": "2026-12-11T18:27:37Z",
       "status": "error",
       "sourceDate": "2026-12-01",
@@ -164,8 +164,8 @@
       "id": "dhn",
       "name": "DHN · Avisos de oleaje",
       "url": "https://www.dhn.mil.pe/portal/avisos-especiales",
-      "checkedAt": "2026-12-26T15:20:14Z",
-      "lastSuccessAt": "2026-12-26T15:20:14Z",
+      "checkedAt": "2026-12-26T16:20:22Z",
+      "lastSuccessAt": "2026-12-26T16:20:22Z",
       "status": "ok",
       "sourceDate": "2026-12-25",
       "error": null,
@@ -229,11 +229,11 @@
       "id": "dicapi",
       "name": "DICAPI · Estado por instalación",
       "url": "https://www.dicapi.mil.pe/estado-de-puertos",
-      "checkedAt": "2026-12-26T15:20:14Z",
-      "lastSuccessAt": "2026-12-26T15:20:14Z",
+      "checkedAt": "2026-12-26T16:20:22Z",
+      "lastSuccessAt": "2026-12-26T16:20:22Z",
       "status": "partial",
       "sourceDate": null,
-      "error": "7 instalación(es) con diferencias entre resumen e historial.",
+      "error": "3 instalación(es) con diferencias entre resumen e historial.",
       "data": {
         "ports": [
           {
@@ -587,9 +587,9 @@
             "name": "MUELLE 3 (TPMC)",
             "captaincy": "Chancay",
             "captaincyId": 7,
-            "status": "Cierre Total del Puerto",
-            "level": "Nivel V",
-            "levelId": 5,
+            "status": "Puerto Abierto",
+            "level": "Nivel I",
+            "levelId": 1,
             "publishedAt": "2026-11-28T15:00:00.000Z",
             "updatedAt": "2026-11-29T03:06:38.000Z",
             "resolutionNumber": "RC 096 2026 MGP DICAPI CY",
@@ -606,15 +606,13 @@
               "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/c05d88ea-b589-48a2-bc3e-bfa08bd837e2.pdf",
               "resolutionVerified": false
             },
-            "discrepancy": true,
-            "needsValidation": true,
+            "discrepancy": false,
+            "needsValidation": false,
             "historyStatus": "ok",
             "historyScope": "Primera página del historial oficial, hasta 10 registros.",
             "historySampleSize": 10,
             "historyTotalRecords": 42,
-            "issues": [
-              "El resumen y el historial difieren en el estado/nivel. Confirmar el alcance y la vigencia con capitanía/terminal."
-            ],
+            "issues": [],
             "sourceUrl": "https://www.dicapi.mil.pe/api/ports?captaincy=7",
             "historyUrl": "https://www.dicapi.mil.pe/api/ports?history=true&portId=161&page=1&pageSize=10"
           },
@@ -623,9 +621,9 @@
             "name": "MUELLE 4 (TPMC)",
             "captaincy": "Chancay",
             "captaincyId": 7,
-            "status": "Cierre Total del Puerto",
-            "level": "Nivel V",
-            "levelId": 5,
+            "status": "Puerto Abierto",
+            "level": "Nivel I",
+            "levelId": 1,
             "publishedAt": "2026-12-18T15:00:00.000Z",
             "updatedAt": "2026-12-18T15:49:29.000Z",
             "resolutionNumber": "RC 105 2026 MGP DICAPI CY",
@@ -642,15 +640,13 @@
               "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/cfc5a35a-a048-4593-97e6-63fbbcc6b193.pdf",
               "resolutionVerified": false
             },
-            "discrepancy": true,
-            "needsValidation": true,
+            "discrepancy": false,
+            "needsValidation": false,
             "historyStatus": "ok",
             "historyScope": "Primera página del historial oficial, hasta 10 registros.",
             "historySampleSize": 10,
             "historyTotalRecords": 44,
-            "issues": [
-              "El resumen y el historial difieren en el estado/nivel. Confirmar el alcance y la vigencia con capitanía/terminal."
-            ],
+            "issues": [],
             "sourceUrl": "https://www.dicapi.mil.pe/api/ports?captaincy=7",
             "historyUrl": "https://www.dicapi.mil.pe/api/ports?history=true&portId=162&page=1&pageSize=10"
           },
@@ -660,8 +656,8 @@
             "captaincy": "Chancay",
             "captaincyId": 7,
             "status": "Cierre Parcial del Puerto",
-            "level": "Nivel III",
-            "levelId": 3,
+            "level": "Nivel II",
+            "levelId": 2,
             "publishedAt": "2026-12-23T01:00:00.000Z",
             "updatedAt": "2026-12-23T01:31:16.000Z",
             "resolutionNumber": "RC 106 2026 MGP DICAPI CY",
@@ -678,15 +674,13 @@
               "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/ade61426-66ef-4672-84fb-4a789ddd344b.pdf",
               "resolutionVerified": false
             },
-            "discrepancy": true,
-            "needsValidation": true,
+            "discrepancy": false,
+            "needsValidation": false,
             "historyStatus": "ok",
             "historyScope": "Primera página del historial oficial, hasta 10 registros.",
             "historySampleSize": 10,
             "historyTotalRecords": 262,
-            "issues": [
-              "El resumen y el historial difieren en el estado/nivel. Confirmar el alcance y la vigencia con capitanía/terminal."
-            ],
+            "issues": [],
             "sourceUrl": "https://www.dicapi.mil.pe/api/ports?captaincy=7",
             "historyUrl": "https://www.dicapi.mil.pe/api/ports?history=true&portId=61&page=1&pageSize=10"
           },
@@ -696,8 +690,8 @@
             "captaincy": "Chancay",
             "captaincyId": 7,
             "status": "Cierre Parcial del Puerto",
-            "level": "Nivel III",
-            "levelId": 3,
+            "level": "Nivel II",
+            "levelId": 2,
             "publishedAt": "2026-12-23T01:00:00.000Z",
             "updatedAt": "2026-12-23T01:31:45.000Z",
             "resolutionNumber": "RC 106 2026 MGP DICAPI CY",
@@ -714,15 +708,13 @@
               "resolutionUrl": "https://www.dicapi.mil.pe/storage/state-ports/5110b60d-3bd2-4c57-b1c4-a6b2c3206c10.pdf",
               "resolutionVerified": false
             },
-            "discrepancy": true,
-            "needsValidation": true,
+            "discrepancy": false,
+            "needsValidation": false,
             "historyStatus": "ok",
             "historyScope": "Primera página del historial oficial, hasta 10 registros.",
             "historySampleSize": 10,
             "historyTotalRecords": 260,
-            "issues": [
-              "El resumen y el historial difieren en el estado/nivel. Confirmar el alcance y la vigencia con capitanía/terminal."
-            ],
+            "issues": [],
             "sourceUrl": "https://www.dicapi.mil.pe/api/ports?captaincy=7",
             "historyUrl": "https://www.dicapi.mil.pe/api/ports?history=true&portId=136&page=1&pageSize=10"
           }
@@ -743,10 +735,10 @@
             "name": "Chancay",
             "slug": "chancay",
             "total": 6,
-            "open": 0,
+            "open": 2,
             "partiallyClosed": 2,
-            "closed": 4,
-            "discrepancies": 4
+            "closed": 2,
+            "discrepancies": 0
           }
         ],
         "warnings": [
@@ -759,11 +751,11 @@
         "timezoneNote": "Las fechas JSON incluyen Z (UTC). La interfaz puede mostrarlas en hora de Perú.",
         "historyLabel": "Registro más reciente devuelto en la primera página del historial",
         "publicPageUrl": "https://www.dicapi.mil.pe/estado-de-puertos",
-        "discrepancyCount": 7,
+        "discrepancyCount": 3,
         "incompleteHistoryCount": 0
       },
-      "checksum": "2db78b78fe81bdeba903443b71f7eb86480a6f07d2b4a6528cc4c9d7da0dfdca",
-      "changedAt": "2026-12-26T03:21:33Z"
+      "checksum": "88fc72169ff2dd4e42dcf3ba25200c50f5bfaa17d6e477bacd224a2a53dced4e",
+      "changedAt": "2026-12-26T16:20:22Z"
     }
   }
 }
